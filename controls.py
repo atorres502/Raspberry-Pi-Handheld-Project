@@ -32,7 +32,7 @@ except ImportError:
 # Configuration (BCM pin numbers) -- update once the hardware is final
 # Avoid GPIO 2-3 (I2C), 7-11 (SPI, needed by the MCP3008) and 14-15 (UART).
 # ---------------------------------------------------------------------------
-JOYSTICK_TYPE = "digital"  # "digital" or "analog"
+JOYSTICK_TYPE = "analog"  # "digital" or "analog"
 
 BUTTON_PINS = {
     "a": 5,
